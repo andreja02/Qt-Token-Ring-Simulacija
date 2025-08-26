@@ -1,0 +1,1 @@
+# Qt-Token-Ring-Simulacija
